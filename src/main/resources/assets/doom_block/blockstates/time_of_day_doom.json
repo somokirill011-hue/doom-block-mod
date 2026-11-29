@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "kill=false,chest=false": {
+      "model": "doom_block:block/time_of_day_doom_0"
+    },
+    "kill=false,chest=true": {
+      "model": "doom_block:block/time_of_day_doom_0_chest"
+    },
+    "kill=true,chest=false": {
+      "model": "doom_block:block/time_of_day_doom_1"
+    },
+    "kill=true,chest=true": {
+      "model": "doom_block:block/time_of_day_doom_1_chest"
+    }
+  }
+}

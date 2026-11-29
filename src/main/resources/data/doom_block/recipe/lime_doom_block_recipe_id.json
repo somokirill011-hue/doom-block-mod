@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "doom_blocks",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:iron_block",
+    "b": "minecraft:redstone",
+    "c": "minecraft:slime_block"
+  },
+  "result": {
+    "id": "doom_block:lime_doom",
+    "count": 1
+  }
+}
