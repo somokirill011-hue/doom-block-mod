@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="doom_block"
+version="1.1.4"
+displayName="Doom Block"
+displayURL="https://modrinth.com/mod/doom-block"
+logoFile="logo.png"
+credits="https://modrinth.com/mod/doom-block <- Mod Doom Block, here"
+authors="MisterCosmos"
+description="Doom Block adds a deadly block with instant damage to the game. Flexible settings and full compatibility with NeoForge 26.1.2."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.doom_block]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.95,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.doom_block]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.1.2]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration
