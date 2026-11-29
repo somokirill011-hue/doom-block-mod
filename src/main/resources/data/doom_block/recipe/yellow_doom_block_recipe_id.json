@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "doom_blocks",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:iron_block",
+    "b": "minecraft:redstone",
+    "c": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "doom_block:yellow_doom",
+    "count": 1
+  }
+}
