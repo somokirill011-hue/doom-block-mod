@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "doom_blocks",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aca"
+  ],
+  "key": {
+    "a": "minecraft:iron_block",
+    "b": "minecraft:lapis_lazuli",
+    "c": "minecraft:glass",
+    "d": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "doom_block:raining_doom",
+    "count": 1
+  }
+}
