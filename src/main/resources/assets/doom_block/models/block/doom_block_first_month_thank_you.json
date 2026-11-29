@@ -1,0 +1,9 @@
+{
+  "parent": "doom_block:custom/doom_block_with_first_month",
+  "textures": {
+    "all": "doom_block:block/doom_block_off",
+    "particle": "doom_block:block/doom_block_off",
+    "missing": "doom_block:block/doom_block_off"
+  },
+  "render_type": "solid"
+}
