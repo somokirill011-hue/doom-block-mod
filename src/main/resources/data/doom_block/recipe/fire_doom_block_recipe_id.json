@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "doom_blocks",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:iron_block",
+    "b": "minecraft:redstone",
+    "c": "minecraft:netherrack"
+  },
+  "result": {
+    "id": "doom_block:fire_doom",
+    "count": 1
+  }
+}
