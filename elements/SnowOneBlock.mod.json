@@ -1,0 +1,25 @@
+{
+  "_fv": 89,
+  "_type": "particle",
+  "definition": {
+    "texture": "snow",
+    "animate": true,
+    "frameDuration": 4,
+    "width": 16.0,
+    "height": 16.0,
+    "scale": {
+      "fixedValue": 2.8
+    },
+    "fixedScale": false,
+    "speedFactor": 1.0,
+    "gravity": 0.1,
+    "maxAge": 300,
+    "maxAgeDiff": 300,
+    "angularVelocity": 0.0,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "emissiveRendering": false,
+    "renderType": "TRANSLUCENT"
+  }
+}

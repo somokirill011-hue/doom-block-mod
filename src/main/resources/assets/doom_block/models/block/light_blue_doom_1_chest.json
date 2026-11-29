@@ -1,0 +1,10 @@
+{
+  "parent": "doom_block:custom/doom_block_with_chest",
+  "textures": {
+    "all": "doom_block:block/light_blue_doom_block",
+    "particle": "doom_block:block/light_blue_doom_block",
+    "0": "doom_block:block/light_blue_doom_block",
+    "1": "doom_block:block/normal"
+  },
+  "render_type": "solid"
+}
