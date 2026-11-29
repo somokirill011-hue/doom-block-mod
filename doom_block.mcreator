@@ -1,0 +1,39 @@
+{
+  "mod_elements": [],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mods/doomblock/DoomBlockMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "doom_block",
+    "modName": "Doom Block",
+    "version": "1.1.1",
+    "author": "MisterCosmos",
+    "websiteURL": "https://modrinth.com/mod/doom-block",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "modPicture": "doom_block_off",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.4",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mods.doomblock"
+  },
+  "mcreatorVersion": 202500228610
+}
