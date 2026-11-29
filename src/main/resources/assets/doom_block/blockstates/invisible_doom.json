@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "chest=false": {
+      "model": "doom_block:block/invisible_doom"
+    },
+    "chest=true": {
+      "model": "doom_block:block/invisible_doom_chest"
+    }
+  }
+}
